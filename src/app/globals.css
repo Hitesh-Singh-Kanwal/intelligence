@@ -367,4 +367,16 @@
     border-left: 3px solid var(--theme-primary);
     background-color: var(--theme-surface);
   }
+
+  .login-brand-panel {
+    background-color: var(--theme-surface);
+    background-image: linear-gradient(
+        165deg,
+        color-mix(in oklch, var(--theme-primary) 6%, var(--theme-surface)) 0%,
+        var(--theme-surface) 45%
+      ),
+      linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+      linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+    background-size: auto, 28px 28px, 28px 28px;
+  }
 }
